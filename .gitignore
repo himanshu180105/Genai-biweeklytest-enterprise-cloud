@@ -6,3 +6,4 @@ chroma_db/
 data/
 work/
 .DS_Store
+outputs/*.zip
