@@ -76,4 +76,4 @@ Sources: []
 
 ## Screenshot
 
-No screenshot is attached. This environment blocked access to the terminal app and denied local-file browser access, so I did not create a simulated screenshot. Run `python -m titancloud_rag.cli --all` and capture the actual terminal output on your machine.
+![Terminal run of all five assessment questions](screenshots/run_questions.png)
